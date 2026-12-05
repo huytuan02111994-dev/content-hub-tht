@@ -1,0 +1,13 @@
+{
+  "name": "Content Hub THT",
+  "short_name": "Content Hub",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f1",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "https://lh3.googleusercontent.com/d/18FbDTjb2von61IHMGL4_lSAjNSDncab-", "sizes": "192x192", "type": "image/jpeg", "purpose": "any" },
+    { "src": "https://lh3.googleusercontent.com/d/1xMS_0CIQZLJ-1WdObdkR5fKpANVxHso7", "sizes": "128x128", "type": "image/png", "purpose": "any" }
+  ]
+}
